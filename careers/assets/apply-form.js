@@ -154,7 +154,7 @@ document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('a').forEach(function (a) {
     var text = a.textContent.trim();
     if (text === 'More Jobs') {
-      a.href = localPage('../../');
+      a.href = localPage('../../../');
       a.removeAttribute('target');
     }
     if (text === 'View Job Description') {

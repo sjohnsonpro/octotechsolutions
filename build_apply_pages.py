@@ -207,7 +207,7 @@ style="border-radius:2px;text-align:center;cursor:pointer;border:1px solid rgb(2
 <div class="flex justify-center lg:block"><a href="../../../../index.html" class="p-2">
 <img alt="Ensitech" class="!relative w-auto !max-w-[200px] !max-h-[70px] !h-auto" style="max-width:200px;max-height:70px;height:auto" src="{ASSET}/images/42438_account_Ensitech_4_logo.png"></a></div>
 <div class="flex justify-center">
-<a href="../../index.html" class="cursor-pointer flex items-center px-3 py-1.5 text-center whitespace-nowrap text-xs rounded-sm font-medium font-roboto bg-white border border-gray-300 text-gray-800 mr-3 h-10">
+<a href="../../../index.html" class="cursor-pointer flex items-center px-3 py-1.5 text-center whitespace-nowrap text-xs rounded-sm font-medium font-roboto bg-white border border-gray-300 text-gray-800 mr-3 h-10">
 <img alt="More Job" width="15" height="15" class="mr-2" src="{ASSET}/recruitcrm.io/externalpages_v2/icons/arrow-right.svg">More Jobs</a>
 <a href="../index.html" class="cursor-pointer flex items-center px-3 py-1.5 text-center whitespace-nowrap text-xs rounded-sm font-medium font-roboto bg-white border border-gray-300 text-gray-800 mr-3 h-10 w-fit">
 <img alt="Job Description" width="15" height="15" class="mr-2" src="{ASSET}/recruitcrm.io/externalpages_v2/icons/file-presentation-box.svg"><span>View Job Description</span></a>
